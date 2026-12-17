@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simflyr | Mobile flight simulator training in Florida</title>
+<meta name="description" content="Simflyr brings Cirrus flight simulator training to flight schools and pilots across Florida. Simulator time by the hour, at our base in Lantana or at your airport.">
+<meta property="og:title" content="Simflyr | Mobile flight simulator training in Florida">
+<meta property="og:description" content="Cirrus simulator time by the hour, at our base in Lantana or at your airport.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://simflyr.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2239'/%3E%3Cpath d='M12 40 L52 22 L38 44 L32 36 Z' fill='%23ffb547'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --ink: #0b2239;
+    --muted: #4c6075;
+    --line: #dbe3ec;
+    --accent: #c9770a;
+    --accent-ink: #ffffff;
+    --hero-bg: #0b2239;
+    --hero-ink: #ffffff;
+    --hero-muted: #b9c8d8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #08141f;
+      --surface: #0f2233;
+      --ink: #eef3f8;
+      --muted: #a5b6c7;
+      --line: #1e374d;
+      --accent: #ffb547;
+      --accent-ink: #0b2239;
+      --hero-bg: #061019;
+      --hero-ink: #ffffff;
+      --hero-muted: #a5b6c7;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  header.hero { background: var(--hero-bg); color: var(--hero-ink); padding: 28px 0 72px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 22px; letter-spacing: -0.02em; }
+  .brand svg { width: 34px; height: 34px; flex: none; }
+  h1 { font-size: clamp(34px, 6vw, 56px); line-height: 1.08; letter-spacing: -0.03em; margin: 64px 0 18px; max-width: 16ch; }
+  .lede { font-size: clamp(18px, 2.4vw, 21px); color: var(--hero-muted); max-width: 46ch; margin: 0 0 32px; }
+  .btn {
+    display: inline-block; background: #ffb547; color: #0b2239; font-weight: 600;
+    padding: 13px 22px; border-radius: 10px; text-decoration: none;
+  }
+  .btn:hover, .btn:focus-visible { background: #ffc66e; }
+  .status { display: inline-block; margin-left: 14px; color: var(--hero-muted); font-size: 15px; }
+  main { padding: 56px 0 24px; }
+  .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
+  .card h2 { font-size: 19px; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .card p { margin: 0; color: var(--muted); }
+  section.more { margin-top: 48px; }
+  section.more h2 { font-size: 26px; letter-spacing: -0.02em; margin: 0 0 12px; }
+  section.more p { color: var(--muted); max-width: 62ch; margin: 0 0 14px; }
+  .contact { margin-top: 48px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 28px 24px; }
+  .contact h2 { margin: 0 0 6px; font-size: 22px; }
+  .contact p { margin: 0 0 16px; color: var(--muted); }
+  .contact a.mail { color: var(--accent); font-weight: 600; font-size: 19px; text-decoration: none; }
+  .contact a.mail:hover { text-decoration: underline; }
+  footer { padding: 36px 0 48px; color: var(--muted); font-size: 14px; }
+  footer p { margin: 0 0 6px; }
+  @media (max-width: 520px) {
+    .status { display: block; margin: 14px 0 0; }
+    h1 { margin-top: 44px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#14324f"/><path d="M12 40 L52 22 L38 44 L32 36 Z" fill="#ffb547"/></svg>
+      <span>Simflyr</span>
+    </div>
+    <h1>Flight simulator training that comes to you.</h1>
+    <p class="lede">Cirrus simulator time by the hour for flight schools and pilots in Florida, at our base in Lantana or at your airport.</p>
+    <a class="btn js-mail" href="#contact">Get in touch</a>
+    <span class="status">Launching in 2027</span>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="grid">
+      <div class="card">
+        <h2>Two Cirrus simulators</h2>
+        <p>One for the SR Series and one for the SF50 Vision Jet, each with the avionics layout pilots fly in the aircraft.</p>
+      </div>
+      <div class="card">
+        <h2>Mobile</h2>
+        <p>One simulator travels in an air-conditioned trailer, so a school can offer simulator training on its own ramp without buying a device.</p>
+      </div>
+      <div class="card">
+        <h2>By the hour</h2>
+        <p>Schools and pilots book the time they need. Instruction is given by the school's own instructors or by ours.</p>
+      </div>
+    </div>
+
+    <section class="more">
+      <h2>What pilots use it for</h2>
+      <p>Instrument procedures and approaches, avionics and autopilot practice, emergencies that cannot be flown safely in the aircraft, and getting ready for a checkride or a move up to the jet.</p>
+      <p>Time in the simulator costs less than the same hour in the aircraft, it is not cancelled by weather, and a lesson can be paused and repeated until it is right.</p>
+    </section>
+
+    <section class="more">
+      <h2>Where we work</h2>
+      <p>Simflyr is based at Palm Beach County Park Airport in Lantana, Florida, and will serve flight schools and Cirrus training centers across South Florida and the eastern United States.</p>
+    </section>
+
+    <div class="contact" id="contact">
+      <h2>Contact</h2>
+      <p>For bookings from 2027, school partnerships or a visit from the mobile simulator:</p>
+      <a class="mail js-mail" data-show href="#contact">Show email address</a>
+      <noscript><p>Email: hello at simflyr dot com</p></noscript>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Simflyr LLC, 2633 Lantana Road, Hangar 312, Lantana, FL 33462, United States</p>
+    <p>Simflyr is an independent company and is not affiliated with Cirrus Aircraft.</p>
+    <p>&copy; 2026 Simflyr LLC</p>
+  </div>
+</footer>
+
+<script>
+// The address is assembled in the browser so it never appears in the page source for scrapers to harvest.
+(function () {
+  var a = ['hello', ['simflyr', 'com'].join('.')].join(String.fromCharCode(64));
+  document.querySelectorAll('.js-mail').forEach(function (el) {
+    el.href = ['mai', 'lto:'].join('') + a;
+    if (el.hasAttribute('data-show')) el.textContent = a;
+  });
+})();
+</script>
+
+</body>
+</html>
